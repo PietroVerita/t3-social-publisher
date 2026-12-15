@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'none'; connect-src 'none'; base-uri 'none'; object-src 'none'; form-action 'none'">
+  <title>T3 Social Publisher</title>
+  <meta name="description" content="Plan a short video on your Mac. Try different cover frames and times in a sample draft, then see what the optional TikTok profile check reads.">
+  <link rel="icon" href="icon.png">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+<div class="wrap">
+<header>
+  <a class="brand" href="index.html"><img src="icon.png" width="44" height="44" alt="">T3 Social Publisher</a>
+  <nav aria-label="Main"><a href="guide.html">User guide</a>
+    <a href="terms.html">Terms of Service</a>
+    <a href="privacy.html">Privacy Policy</a></nav>
+</header>
+<main>
+<section class="hero" aria-labelledby="headline">
+  <div class="intro">
+    <p class="kicker">Video planner for Mac</p>
+    <h1 id="headline">Pick a frame.<br>Pick a time.</h1>
+    <p>Keep each short video with its caption, cover and place on your calendar. T3 Social Publisher saves the plan on your Mac. Your video stays there too.</p>
+    <a class="more" href="guide.html">Read the user guide <span aria-hidden="true">↗</span></a>
+  </div>
+  <div class="sample" role="group" aria-label="Interactive example of a draft post">
+    <div class="meta"><span>Sample draft</span><span>Friday · Local time</span></div>
+    <div class="editor">
+      <div class="poster" aria-hidden="true">
+        <svg viewBox="0 0 225 400" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#0d0e12"/><stop offset=".6" stop-color="#92969c"/><stop offset="1" stop-color="#151518"/></linearGradient>
+            <radialGradient id="light" cx=".36" cy=".3" r=".8"><stop stop-color="white"/><stop offset=".88" stop-color="#dadee5"/><stop offset="1" stop-color="#888993"/></radialGradient>
+            <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="0.76" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+          </defs>
+          <rect width="225" height="400" fill="url(#sky)"/>
+          <path d="M19 94l.5 0M90 63h.5M202 47h1M181 92h.5M30 152h1M130 20h.5M58 80h1M189 166h.5M15 57h.5" stroke="white" stroke-linecap="round" stroke-width="1.3"/>
+          <g id="orb"><circle cx="109" cy="141" r="59" fill="url(#light)"/><circle cx="109" cy="141" r="54" fill="#0b0b0c"/></g>
+          <path d="M0 242L0 171 25 193 47 195 70 215 90 203 101 206 127 187 139 190 156 170 184 198 208 186 225 176V285H0Z" fill="#53555b"/>
+          <path d="M0 259V214L25 206 40 188 72 206 80 203 94 212 108 211 130 224 142 213 154 220 172 202 180 201 212 166 225 167V300H0Z" fill="#292a2e"/>
+          <path d="M0 400V203L12 216 30 222 45 237 64 238 97 254 120 251 142 234 189 221 212 195 225 189V400Z" fill="#0c0c0d"/>
+          <rect width="225" height="400" filter="url(#grain)" opacity=".19"/>
+        </svg>
+        <small>Night studies</small><b>Solar<br>eclipse</b>
+        <span class="stamp"><span class="early">09:00</span><span class="mid">18:30</span><span class="late">21:00</span> · Fri</span>
+      </div>
+      <div class="details">
+        <h3>Solar eclipse</h3>
+        <p>For two minutes, the stars came out at noon.</p>
+        <fieldset><legend>Cover frame</legend><div class="choices">
+          <label><input type="radio" name="frame" id="frame1"><span>0:02</span></label>
+          <label><input type="radio" name="frame" id="frame2" checked><span>0:08</span></label>
+          <label><input type="radio" name="frame" id="frame3"><span>0:14</span></label>
+        </div></fieldset>
+        <fieldset><legend>Planned time</legend><div class="choices">
+          <label><input type="radio" name="time" id="early"><span>09:00</span></label>
+          <label><input type="radio" name="time" id="mid" checked><span>18:30</span></label>
+          <label><input type="radio" name="time" id="late"><span>21:00</span></label>
+        </div></fieldset>
+      </div>
+    </div>
+    <p class="note">Try a frame and a time. This example never saves or sends a post.</p>
+  </div>
+</section>
+<section class="flow">
+  <h2>On your Mac</h2>
+  <div><p>Preview a video, choose a cover and write a caption for each channel. Move a draft to a different day as your plans change. The current desktop test has no automatic uploads or publishing.</p></div>
+</section>
+<section class="flow">
+  <h2>TikTok profile check</h2>
+  <div><p>Invited testers can use TikTok’s own sign-in page to check which account they selected. The test reads a display name and an app-specific ID once. You can use the planner without signing in.</p>
+  <a class="more" href="privacy.html#check">What the check reads <span aria-hidden="true">↗</span></a></div>
+</section>
+</main>
+<footer>
+  <span>Independent project by Pietro Verità</span>
+  <a href="mailto:tipsmediagroup@gmail.com">tipsmediagroup@gmail.com</a>
+</footer>
+</div>
+</body>
+</html>
